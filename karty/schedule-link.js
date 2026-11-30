@@ -7,7 +7,7 @@ function addObservationLink() {
   const link = document.createElement('a')
   link.dataset.mimObservations = ''
   link.className = 'sch__sync'
-  link.textContent = 'Карты наблюдения'
+  link.textContent = 'Отчёт по ученику'
   link.href = '/karty/'
   link.addEventListener('click', () => {
     const date = schedule.querySelector('.sch__date')?.value
