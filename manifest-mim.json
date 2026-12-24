@@ -1,0 +1,15 @@
+{
+  "name": "Маша и Медведь — платформа",
+  "short_name": "Маша и Медведь",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563EB",
+  "icons": [
+    { "src": "/icons-mim/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons-mim/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons-mim/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
