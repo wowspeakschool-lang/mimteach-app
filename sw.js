@@ -7,6 +7,11 @@
  *
  * Сообщение приходит от edge-функции web-push: { title, body, url, tag }.
  */
+// Иконка уведомления — своя у школы: у MimTeach Маша и Медведь, у WowSpeak «W».
+const ICON = /mim-teach\.ru$/i.test(self.location.hostname)
+  ? "/icons-mim/icon-192.png"
+  : "/icons/icon-192.png";
+
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (event) =>
   event.waitUntil(self.clients.claim()),
@@ -22,8 +27,8 @@ self.addEventListener("push", (event) => {
   event.waitUntil(
     self.registration.showNotification(data.title || "WowSpeak", {
       body: data.body || "",
-      icon: "/icons/icon-192.png",
-      badge: "/icons/icon-192.png",
+      icon: ICON,
+      badge: ICON,
       tag: data.tag || undefined,
       data: { url: data.url || "/" },
     }),
